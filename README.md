@@ -2,8 +2,6 @@
 
 An end-to-end Formula 1 analytics project built with Python, MySQL, and Streamlit. The platform integrates race, driver, lap, tire strategy, pit-stop, position, and telemetry data from the OpenF1 API into a relational database, with an interactive dashboard for exploring race performance.
 
-Developed as an individual graduate course project for **DSCI 551: Foundations of Data Management** at the University of Southern California (Fall 2026).
-
 ## Project highlights
 
 | Metric | Result |
