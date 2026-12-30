@@ -264,5 +264,4 @@ This is an independent academic project and is not affiliated with Formula 1, it
 ## Author
 
 **Ryuichi Niwa**  
-University of Southern California  
-DSCI 551: Foundations of Data Management | Fall 2026
+
